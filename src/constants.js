@@ -14,6 +14,7 @@ import imgZuca from "./assets/zuca.png"
 import imgWorkzi from "./assets/workzi_full.png"
 import imgHuzzler from "./assets/huzzler.png"
 import imgRentit from "./assets/rentit.png"
+import imgOmrFreshFish from "./assets/omrfreshfish.jpg"
 
 export const NAV_LINKS = [
   { label: "Home", id: "home" },
@@ -66,6 +67,14 @@ export const CATEGORIES = [
 ];
 
 export const PROJECTS = [
+  {
+    name: "OMR Fresh Fish",
+    cat: "Web Application",
+    img: imgOmrFreshFish,
+    desc: "Fresh seafood e-commerce and delivery platform serving Chennai's OMR region with sea fish, freshwater fish, prawns, crabs, squid, and ready-to-cook selections.",
+    tags: ["Next.js", "E-Commerce", "Seafood Delivery", "Chennai"],
+    link: "https://www.omrfreshfish.com/",
+  },
   {
     name: "Workzi",
     cat: ["Web Application", "SaaS & AI Platforms"],
